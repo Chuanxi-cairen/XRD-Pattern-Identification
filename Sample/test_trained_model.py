@@ -164,7 +164,7 @@ def build_hard_mask(label_to_compound, n_classes: int, required_elements, only_a
         if only_allowed_elements:
             matched = required_set.issubset(comp_elements) and comp_elements.issubset(required_set)
         else:
-            matched = required_set.issubset(comp_elements)
+            matched = bool(comp_elements & required_set)
 
         if matched:
             mask[label_idx] = True
