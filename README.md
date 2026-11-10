@@ -39,7 +39,7 @@ The key methodological components are:
 │   ├── tabulate_Perovskite.py      #   CIF standardization entry point
 │   ├── tabulate_cifs_all/          #   CIF standardization + de-duplication
 │   ├── augment.py                  #   Data-augmentation entry point
-│   ├── data_augment/               #   Augmentation package (6 physical effects)
+│   ├── data_augment/               #   Augmentation package (5 physical effects)
 │   └── build_xrd_dataset.py        #   Merge / split / label the final datasets
 ├── comp_label_map/                 # Compound -> label maps for each model
 │   ├── icsd_comp_labels.csv        #   ICSD (5203 classes)
