@@ -1,0 +1,82 @@
+[
+ {
+  "file": "CaTiO3_62_R050456-1.npy",
+  "source": "rruff__CaTiO3__Perovskite__R050456-1.npy",
+  "formula": "CaTiO3",
+  "class": null,
+  "n_rep": 50,
+  "library_size": 5061,
+  "main_cif_resolved": null,
+  "max_before_norm": 0.56
+ },
+ {
+  "file": "CaTiO3_62_R060345-9.npy",
+  "source": "rruff__CaTiO3__Perovskite__R060345-9.npy",
+  "formula": "CaTiO3",
+  "class": null,
+  "n_rep": 50,
+  "library_size": 5061,
+  "main_cif_resolved": null,
+  "max_before_norm": 0.5
+ },
+ {
+  "file": "CaTiO3_62_R070184-9.npy",
+  "source": "rruff__CaTiO3__Perovskite__R070184-9.npy",
+  "formula": "CaTiO3",
+  "class": null,
+  "n_rep": 50,
+  "library_size": 5061,
+  "main_cif_resolved": null,
+  "max_before_norm": 0.53
+ },
+ {
+  "file": "CaTiO3_62_R110178-9.npy",
+  "source": "rruff__CaTiO3__Perovskite__R110178-9.npy",
+  "formula": "CaTiO3",
+  "class": null,
+  "n_rep": 50,
+  "library_size": 5061,
+  "main_cif_resolved": null,
+  "max_before_norm": 0.36
+ },
+ {
+  "file": "CaTiO3_62_PMC13787603.npy",
+  "source": "lit__CaTiO3__PMC13787603__green_curve__CaTiO3_62.npy",
+  "formula": "CaTiO3",
+  "class": null,
+  "n_rep": 50,
+  "library_size": 5061,
+  "main_cif_resolved": null,
+  "max_before_norm": 0.68
+ },
+ {
+  "file": "GdMnO3_62_InorgChem2023_Fig9e.npy",
+  "source": "lit__GdMnO3__InorgChem2023_Fig9e.npy",
+  "formula": "GdMnO3",
+  "class": "GdMnO3|62",
+  "n_rep": 50,
+  "library_size": 5061,
+  "main_cif_resolved": null,
+  "max_before_norm": 100.56
+ },
+ {
+  "file": "GdMnO3_62_APhysPolA117_218.npy",
+  "source": "lit__GdMnO3__ActaPhysPolA_117_218_Fig1.npy",
+  "formula": "GdMnO3",
+  "class": null,
+  "n_rep": 50,
+  "library_size": 5061,
+  "main_cif_resolved": null,
+  "max_before_norm": 0.74
+ },
+ {
+  "file": "LaNiO3_167_MaterRes2002.npy",
+  "source": "lit__LaNiO3__MaterRes2002_5_330_Fig1b.npy",
+  "formula": "LaNiO3",
+  "class": null,
+  "n_rep": 50,
+  "library_size": 5061,
+  "main_cif_resolved": null,
+  "max_before_norm": 0.94
+ }
+]

@@ -30,6 +30,8 @@ The key methodological components are:
 │   ├── test_trained_model.py           #   predict top-k phases for .npy spectra
 │   ├── compute_metrics.py              #   Top-1/3/5 against a truth file
 │   ├── truth.csv                       #   ground truth of the 8 measured patterns
+│   ├── impurgen8.npy                   #   400 impurity-augmented spectra (8 x 50)
+│   ├── impurgen8_meta.json             #   phase of each of the 8 source patterns
 │   ├── rename_map.csv                  #   original -> short file name, sha256
 │   └── RRUFF_processed/                #   the 8 measured patterns (ready to predict)
 ├── Domain shift/                       # Domain-shift analysis
@@ -126,6 +128,26 @@ Expected on the 8 patterns with `--model o84` (element constraint on):
 ```
 Top-1: 0.8750 (7/8)   Top-3: 1.0000 (8/8)   Top-5: 1.0000 (8/8)
 ```
+
+### 3. Score the 400 impurity-augmented spectra
+
+`Sample/impurgen8.npy` holds 8 x 50 = 400 impurity-augmented versions of the same
+8 patterns (shape `(8, 50, 4501)`), generated with the impurity module of
+`Data/data_augment/`. `impurgen8_meta.json` gives the phase of each of the 8
+source patterns, so the truth of every variant is known without a separate label
+file.
+
+```bash
+python compute_metrics.py --model o84 --data-dir . --truth-from-meta impurgen8_meta.json
+python compute_metrics.py --model o84 --data-dir . --truth-from-meta impurgen8_meta.json --no-constraint
+```
+
+Expected with `--model o84`:
+
+| Setting | Top-1 | Top-3 | Top-5 |
+|---|---:|---:|---:|
+| element constraint on | 0.8225 | 0.9600 | 1.0000 |
+| element constraint off | 0.6450 | 0.8000 | 0.8375 |
 
 ### Element constraint
 
@@ -331,6 +353,7 @@ The model backbone is imported from `Model/basemodel.py` and the weights from
   the literature. `Sample/truth.csv` gives the class of each file, and
   `Sample/rename_map.csv` maps the short file names back to the original
   descriptive names, together with source IDs and DOIs.
+
 
 ---
 
