@@ -331,10 +331,6 @@ The model backbone is imported from `Model/basemodel.py` and the weights from
   the literature. `Sample/truth.csv` gives the class of each file, and
   `Sample/rename_map.csv` maps the short file names back to the original
   descriptive names, together with source IDs and DOIs.
-- `truth.csv` records the DOI of each literature pattern. The LaNiO3 entry was
-  corrected to `10.1590/S1516-14392002000300018` and the GdMnO3 entry to
-  `10.12693/APhysPolA.129.43`; both earlier citations pointed to unrelated
-  articles.
 
 ---
 
