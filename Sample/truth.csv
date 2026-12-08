@@ -1,0 +1,9 @@
+file,class,source,source_id,doi
+RRUFF_CaTiO3_1.npy,CaTiO3|62,RRUFF,R050456-1,
+RRUFF_CaTiO3_2.npy,CaTiO3|62,RRUFF,R060345-9,
+RRUFF_CaTiO3_3.npy,CaTiO3|62,RRUFF,R070184-9,
+RRUFF_CaTiO3_4.npy,CaTiO3|62,RRUFF,R110178-9,
+Lit_CaTiO3_1.npy,CaTiO3|62,literature,PMC13787603,10.1039/d6ra09640a
+Lit_GdMnO3_1.npy,GdMnO3|62,literature,InorgChem2023_Fig9e,10.1021/acs.inorgchem.2c03872
+Lit_GdMnO3_2.npy,GdMnO3|62,literature,ActaPhysPolA_129_43,10.12693/APhysPolA.129.43
+Lit_LaNiO3_1.npy,LaNiO3|167,literature,MaterRes2002_5_330_Fig1b,10.1590/S1516-14392002000300018
