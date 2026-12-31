@@ -74,11 +74,12 @@ inference and `compute_metrics.py` do not need CUDA.
 ## Quick start: inference and evaluation on real samples
 
 `Sample/RRUFF_processed/` holds **8 measured perovskite patterns** (5 CaTiO3,
-2 GdMnO3, 1 LaNiO3). Every file is a float array of 4501 points on a common
-2θ = 0–90° raster (0.02° per point) with the intensity normalised to 0–100.
-The measured window differs per source (10–80°, 15–80°, 20–70°, …); points
-outside the measured window are filled with noise, so the array shape is uniform
-while the informative range is not. Their ground truth is `Sample/truth.csv`.
+2 GdMnO3, 1 LaNiO3). Every file is a float32 array of 4501 points on the model's
+2θ grid, `np.linspace(10, 80, 4501)` (step ≈ 0.015556°), with the intensity
+normalised to 0–100. The measured window differs per source (e.g. 20–70°,
+15–80°, 0–90°); points outside the measured window are filled with noise, so the
+array shape is uniform while the informative range is not. Their ground truth is
+`Sample/truth.csv`.
 
 ### 1. Predict
 
